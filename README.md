@@ -1,8 +1,8 @@
 # FEAST OR FLEE — A Turkey's Great Escape
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-turkey--run--game--01-orange)](https://make.fun/c/turkey-run-game-01)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Node 22](https://img.shields.io/badge/Node-22-brightgreen.svg)](https://nodejs.org)
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/Biggals12/turkey-run-game-01-v2/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/Biggals12/turkey-run-game-01-v2/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
 
 A 3D turkey-escape lane runner built for the [make.fun turkey-run-game-01 bounty](https://make.fun/c/turkey-run-game-01).
 
